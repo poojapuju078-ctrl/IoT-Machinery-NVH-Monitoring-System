@@ -50,4 +50,4 @@ The Raspberry Pi Pico processes sensor data and alerts users using LEDs, a buzze
 
 ## Author
 
-Upenderpal Singh
+Pooja Kumari
